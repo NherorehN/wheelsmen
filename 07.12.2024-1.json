@@ -1,0 +1,25 @@
+{
+    "name": "Linda Lin",
+    "age": 33,
+    "address": {
+        "street": "Jefferson Grove",
+        "city": "East Thomas",
+        "state": "Tennessee",
+        "zip": "75505"
+    },
+    "contact": {
+        "phone": "(304)777-2964",
+        "servicePhone": "800848155"
+    },
+    "birthday": "1992-09-01",
+    "ip": "185.25.195.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Risk pull card order management quite. Account wrong many page. Use team again.\nYes catch it both know sign. Design economic sell he. Act huge box use feel key reduce.",
+        "bio": "Wall discussion wrong affect become treat though interview. Heart too participant new probably TV.\nInvolve parent win safe sometimes. New light focus and."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
