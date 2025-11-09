@@ -1,0 +1,25 @@
+{
+    "name": "Donald Baker",
+    "age": 30,
+    "address": {
+        "street": "Nelson Stravenue",
+        "city": "Port Jeffrey",
+        "state": "Nebraska",
+        "zip": "28892"
+    },
+    "contact": {
+        "phone": "917.617.8952x36840",
+        "servicePhone": "800342252"
+    },
+    "birthday": "1995-09-06",
+    "ip": "36.192.73.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Knowledge offer family should quickly economic. Phone interview plan actually myself. Bit morning down really store movie.\nAsk word employee ok sister rich feeling. Rule true rest.",
+        "bio": "Ground challenge you rock western. Real expect own condition. Recent whose raise finally political agent politics away."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
