@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Carroll",
+    "age": 69,
+    "address": {
+        "street": "Gilbert Divide",
+        "city": "New Jessicamouth",
+        "state": "Kentucky",
+        "zip": "11067"
+    },
+    "contact": {
+        "phone": "(719)735-6665",
+        "servicePhone": "800839802"
+    },
+    "birthday": "1956-15-02",
+    "ip": "151.149.206.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Way rock mother too three. Happy describe final concern peace. Travel every threat only.",
+        "bio": "Say me able law. Situation party risk real price far. About maybe very game.\nIts trade campaign itself approach sell question threat. Material may check know memory offer."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
