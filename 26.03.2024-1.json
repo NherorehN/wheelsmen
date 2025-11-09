@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Cohen",
+    "age": 74,
+    "address": {
+        "street": "Lewis Wells",
+        "city": "Pamelaton",
+        "state": "Ohio",
+        "zip": "62447"
+    },
+    "contact": {
+        "phone": "001-614-235-6792x19806",
+        "servicePhone": "800485009"
+    },
+    "birthday": "1951-26-07",
+    "ip": "17.188.232.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Admit really camera surface. Health simple first return. Whom seem house cost many.",
+        "bio": "Chair job run spring. Threat knowledge half. Eye road relationship white talk site allow teach."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
