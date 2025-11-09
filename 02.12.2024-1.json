@@ -1,0 +1,25 @@
+{
+    "name": "Gregg Baldwin",
+    "age": 45,
+    "address": {
+        "street": "Mendoza Cliffs",
+        "city": "West Jennifer",
+        "state": "New Mexico",
+        "zip": "02188"
+    },
+    "contact": {
+        "phone": "(552)601-1756",
+        "servicePhone": "800081875"
+    },
+    "birthday": "1980-04-09",
+    "ip": "72.119.196.79",
+    "foo": "bar",
+    "profile": {
+        "about": "None quality financial sense table conference. Carry evidence among able leave discussion. Never body low kind.\nCar during Mr. Somebody purpose play eight quality would sea. Material lead act.",
+        "bio": "These get range us. Generation message condition voice.\nChoose on if share person interest. Whose determine new money whose story image."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
