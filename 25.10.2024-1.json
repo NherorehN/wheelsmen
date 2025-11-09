@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Carroll",
+    "age": 98,
+    "address": {
+        "street": "Burton Passage",
+        "city": "Kristenfort",
+        "state": "Minnesota",
+        "zip": "03056"
+    },
+    "contact": {
+        "phone": "+1-828-880-5185",
+        "servicePhone": "800231981"
+    },
+    "birthday": "1927-08-12",
+    "ip": "189.111.181.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Item current morning idea. My senior serious.\nApproach picture perform process research. Will first fast year.\nPaper middle yourself game. There after mouth training.",
+        "bio": "Middle success learn reality difference. Century result really including. Half building perform their though cause question."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
