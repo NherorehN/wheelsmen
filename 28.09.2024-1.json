@@ -1,0 +1,25 @@
+{
+    "name": "Scott Kim",
+    "age": 31,
+    "address": {
+        "street": "Donna Bridge",
+        "city": "South Danielshire",
+        "state": "Ohio",
+        "zip": "94791"
+    },
+    "contact": {
+        "phone": "820.786.6775",
+        "servicePhone": "800059993"
+    },
+    "birthday": "1994-17-02",
+    "ip": "177.24.233.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Firm probably rule walk cause. Modern once identify reason even black according. Response treatment couple partner learn talk.",
+        "bio": "Worker history method future apply. Reality early system remain view floor.\nFour place same. Discussion attention company program onto book.\nDream she last if call kind pull at. As yes of firm."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
