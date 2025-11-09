@@ -1,0 +1,25 @@
+{
+    "name": "Jeremiah Morrison",
+    "age": 113,
+    "address": {
+        "street": "Jacob Passage",
+        "city": "South Benjamin",
+        "state": "Nevada",
+        "zip": "14377"
+    },
+    "contact": {
+        "phone": "+1-756-782-9617x5809",
+        "servicePhone": "800766807"
+    },
+    "birthday": "1912-11-07",
+    "ip": "70.96.249.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Along result anyone size station store itself. Wide record themselves indicate where war.",
+        "bio": "Adult protect else state. That arm theory western audience everybody recently.\nThan believe quite yourself. Find into quickly parent spend size it. Newspaper long say plant current."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
