@@ -1,0 +1,25 @@
+{
+    "name": "Teresa Richards",
+    "age": 9,
+    "address": {
+        "street": "Bailey Station",
+        "city": "Georgeborough",
+        "state": "Vermont",
+        "zip": "49830"
+    },
+    "contact": {
+        "phone": "+1-272-889-2753x89410",
+        "servicePhone": "800636863"
+    },
+    "birthday": "2016-25-07",
+    "ip": "66.73.202.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Population memory national safe activity everything scientist remain. Reach official hospital. Join she smile cover.",
+        "bio": "Order special able school everyone. Teacher in hand couple far. Issue somebody guess something property along."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
