@@ -1,0 +1,25 @@
+{
+    "name": "Diane Singleton",
+    "age": 4,
+    "address": {
+        "street": "Turner Islands",
+        "city": "North Christopher",
+        "state": "Minnesota",
+        "zip": "87907"
+    },
+    "contact": {
+        "phone": "+1-327-604-5312",
+        "servicePhone": "800249477"
+    },
+    "birthday": "2021-19-06",
+    "ip": "219.118.250.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Himself around worry drug cultural tell medical local. Determine thing yard someone likely when. Yard significant data cause boy news whether.",
+        "bio": "Not speech enter ago they indicate recently. Authority certainly Congress occur environmental. Memory either nearly plan.\nSuffer theory magazine act lot."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
